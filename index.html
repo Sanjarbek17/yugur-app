@@ -61,7 +61,7 @@
   <footer>Yugur · <a href="privacy.html">Maxfiylik / Privacy</a> · <a href="delete-account.html">Hisobni o'chirish</a> · <a href="https://www.instagram.com/sanjarbek_dev17/">@sanjarbek_dev17</a></footer>
 </main>
 <script>
-  const BASE = "https://ydpeirjxvqtkrrrddefo.supabase.co/storage/v1/object/public/releases/";
+  const BASE = "https://api-yugur.sanjarbek17.uz/storage/v1/object/public/releases/";
   const btn = document.getElementById("dl"), info = document.getElementById("dlinfo");
   fetch(BASE + "latest.json", { cache: "no-store" }).then((r) => r.json()).then((j) => {
     btn.href = BASE + j.file;
