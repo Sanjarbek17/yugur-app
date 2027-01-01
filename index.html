@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Yugur download page (Jarvis ticket fe0bc286). Published on GitHub Pages from the public repo Sanjarbek17/yugur-app
-     by tools/publish_site.sh. The button always points at the newest release: it reads latest.json from the public
+     by tools/publish_site.sh. The green button opens the waitlist in the Telegram bot. The download button points at the newest release: it reads latest.json from the public
      storage bucket `releases` on our own servers (put there by tools/publish_apk.py), so a new version needs no page change. -->
 <html lang="uz"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,6 +21,7 @@
   .btn { display: block; text-align: center; background: #43a047; color: #fff; text-decoration: none; font-weight: 800;
          font-size: 20px; padding: 18px; border-radius: 16px; box-shadow: 0 8px 26px #43a04766; }
   .btn small { display: block; font-weight: 500; font-size: 14px; opacity: .9; margin-top: 2px; }
+  .btn.alt { background: #131c45; border: 1px solid #3fe6c4; box-shadow: none; font-size: 17px; padding: 14px; }
   .btn.off { background: #39406a; box-shadow: none; pointer-events: none; }
   .note { color: #8d93b8; font-size: 14px; margin: 10px 0 0; text-align: center; }
   .shots { display: flex; gap: 10px; margin: 28px 0; overflow-x: auto; }
@@ -38,8 +39,8 @@
   <h1>Yugurib <span>shaharni egalla</span></h1>
   <p class="lead">Xarita olti burchakli kataklarga bo'lingan. Qaysi katakdan yugurib o'tsangiz, u sizniki. Aylana yasasangiz, ichidagisi ham sizniki. Bepul, Samarqanddan boshlaymiz.</p>
 
-  <a id="dl" class="btn off" href="#">Android uchun yuklab olish<small id="dlinfo">yuklanmoqda…</small></a>
-  <p class="note">Faqat Android (8.0 va yangi). iPhone versiyasi keyinroq.</p>
+  <a class="btn" href="https://t.me/YugurAppBot?start=join-site">Sinovga yozilish<small>Telegram botda 3 ta qisqa savol · Записаться на тест</small></a>
+  <p class="note">Birinchi sinovchilarni yig'yapmiz. Joy ochilganda bot havolani yuboradi. Hozircha Android, iPhone keyinroq.</p>
 
   <div class="shots">
     <img src="shot-map.jpg" alt="Xarita va kataklar">
@@ -47,7 +48,8 @@
     <img src="shot-top.jpg" alt="Reyting">
   </div>
 
-  <h2>Qanday o'rnatiladi</h2>
+  <h2>Kutmasdan o'rnatish (Android)</h2>
+  <a id="dl" class="btn alt off" href="#">Faylni yuklab olish<small id="dlinfo">yuklanmoqda…</small></a>
   <div class="card"><ol>
     <li>Yuqoridagi tugmani bosing, fayl yuklanadi.</li>
     <li>Yuklangan faylni oching. Telefon so'rasa, <b>«Noma'lum ilovalarga ruxsat»</b> (Install unknown apps) ni yoqing.</li>
@@ -56,7 +58,8 @@
   <p class="note">Yangi versiyalar keyin ilovaning o'zida chiqadi: «Yangilash» ni bossangiz bo'ldi.</p>
 
   <div class="ru"><b>По-русски:</b> Yugur — бесплатная игра для бегунов: беги по городу и захватывай шестиугольники на карте.
-    Нажмите кнопку выше, откройте скачанный файл, разрешите установку из этого источника и войдите через Telegram. Пока только Android.</div>
+    Мы набираем первых тестировщиков: нажмите зелёную кнопку и ответьте боту на 3 вопроса, он пришлёт ссылку, когда место откроется.
+    Не хотите ждать: скачайте файл, откройте его, разрешите установку из этого источника и войдите через Telegram. Пока только Android.</div>
 
   <footer>Yugur · <a href="privacy.html">Maxfiylik / Privacy</a> · <a href="delete-account.html">Hisobni o'chirish</a> · <a href="https://www.instagram.com/sanjarbek_dev17/">@sanjarbek_dev17</a></footer>
 </main>
